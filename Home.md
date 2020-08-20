@@ -1,6 +1,6 @@
 This document provides a technical specification about how microkv is designed and implemented.
 
-> Before reading, consider a look at the [Threat Model](threat_model.md) document to understand the types of attacks that microkv aim to mitigate against, and the security invariants that are upheld. 
+> Before reading, consider a look at the [Threat Model](https://github.com/ex0dus-0x/microkv/wiki/Threat-Model) document to understand the types of attacks that microkv aim to mitigate against, and the security invariants that are upheld. 
 
 ## Technical Description
 
