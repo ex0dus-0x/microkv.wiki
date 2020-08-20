@@ -1,5 +1,3 @@
-# Internal Design
-
 This document provides an in-depth technical specification about how microkv is designed and implemented.
 
 ## Technical Description
