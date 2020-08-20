@@ -13,8 +13,3 @@ __microkv__ is comprised of a base library, which enables developers to implemen
 ### What microkv Isn't
 
 microkv is _not_ a replacement for relational databases, or even many of the industry-grade key-value store implementations out there. Relational / SQL-based database implementations often are much more feature-rich, and rely on an [ACID](https://en.wikipedia.org/wiki/ACID)-based transactional model that a key-value store may not adhere to.
-
-## Implementation
-
-### Security
-
