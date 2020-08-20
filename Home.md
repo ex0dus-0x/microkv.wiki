@@ -6,13 +6,13 @@ This document provides a technical specification about how microkv is designed a
 
 ### What microkv Is
 
-__microkv__ is a minimal  _key-value store_, which enables users and developers to store key-value pairs in a persistent state. __microkv__ is implemented such that key-value pairs can index not only primitive types, but also well-formed, serializable structured types, making them an appealing alternative for database implementations that are strict with how data is persisted (ie with tables).
+__microkv__ is a minimal security-focused _key-value store_, which enables users and developers to store key-value pairs in a persistent and secured state. __microkv__ is implemented such that key-value pairs can index not only primitive types, but also well-formed, serializable structured types, making them an appealing alternative for database implementations that are strict with how data is persisted (ie with tables).
 
-microkv is comprised of a base library, which enables developers to implement alongside their application. This can include...
+__microkv__ is comprised of a base library, which enables developers to implement alongside their application. __microkv__ also supports a proof-of-concept CLI application that 
 
 ### What microkv Isn't
 
-microkv is _not_ a replacement for relational databases, or even many of the industry-grade key-value store implementations out there. Relational / SQL-based database implementations often are much more feature-ful, and rely on an [ACID](https://en.wikipedia.org/wiki/ACID)-based transactional model that a key-value store may not adhere to.
+microkv is _not_ a replacement for relational databases, or even many of the industry-grade key-value store implementations out there. Relational / SQL-based database implementations often are much more feature-rich, and rely on an [ACID](https://en.wikipedia.org/wiki/ACID)-based transactional model that a key-value store may not adhere to.
 
 ## Implementation
 
