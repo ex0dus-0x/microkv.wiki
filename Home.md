@@ -1,4 +1,6 @@
-This document provides an in-depth technical specification about how microkv is designed and implemented.
+This document provides a technical specification about how microkv is designed and implemented.
+
+> Before reading, consider a look at the [Threat Model](threat_model.md) document to understand the types of attacks that microkv aim to mitigate against, and the security invariants that are upheld. 
 
 ## Technical Description
 
@@ -15,6 +17,4 @@ microkv is _not_ a replacement for relational databases, or even many of the ind
 ## Implementation
 
 ### Security
-
-> Before reading, consider a look at the [Threat Model](threat_model.md) document to understand the types of attacks that microkv aim to mitigate against, and the security invariants that are upheld. 
 
